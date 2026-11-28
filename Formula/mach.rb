@@ -12,34 +12,34 @@
 #
 # Placeholders (substituted, kept off a templating DSL on purpose: brew
 # formulas are Ruby, {{ }} would collide):
-#   0.13.8            the release version (no leading v)
-#   v0.13.8          the release tag (v-prefixed)
-#   60f6054affd96876fbc9c75097ec067d61c63a1a5cea3c848db616de1eb196e4  9e37f6acf67f524009decf16b6e4a3c0fb9f797435869f27f936e6bb6a573a4c  cb3dd9ae752a3fb5bee07caec521e57a65123ae34d4df0650cb89cdb55968c65  1582cb2e4ca6353b20328efc6135ac045fe81bc6b6dbce9c56daade9b3942871
+#   0.13.9            the release version (no leading v)
+#   v0.13.9          the release tag (v-prefixed)
+#   1bc1109e28cebc396c0ca5132de6741136095259798bc8590bd48a9165510fdd  320aa8af004e8091748c1d3213c8d3f29d004d15c54c48996763c1796e081c09  c8e87806b3f7696d32f57fe3c2bb84c985a6cc60406fa99b8377ef9e3cbc8ce6  b325c8eeba891029fad0b41a2ec2fcdbbfbe6afc5b1d2cdab9806d7a6371db49
 class Mach < Formula
   desc "mach agent — outbound-only remote access daemon (remote CLI access to enrolled machines)"
   homepage "https://github.com/TevaServices/mach"
-  version "0.13.8"
+  version "0.13.9"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/TevaServices/mach/releases/download/v0.13.8/mach_0.13.8_darwin_amd64.zip"
-      sha256 "cb3dd9ae752a3fb5bee07caec521e57a65123ae34d4df0650cb89cdb55968c65"
+      url "https://github.com/TevaServices/mach/releases/download/v0.13.9/mach_0.13.9_darwin_amd64.zip"
+      sha256 "c8e87806b3f7696d32f57fe3c2bb84c985a6cc60406fa99b8377ef9e3cbc8ce6"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/TevaServices/mach/releases/download/v0.13.8/mach_0.13.8_darwin_arm64.zip"
-      sha256 "1582cb2e4ca6353b20328efc6135ac045fe81bc6b6dbce9c56daade9b3942871"
+      url "https://github.com/TevaServices/mach/releases/download/v0.13.9/mach_0.13.9_darwin_arm64.zip"
+      sha256 "b325c8eeba891029fad0b41a2ec2fcdbbfbe6afc5b1d2cdab9806d7a6371db49"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/TevaServices/mach/releases/download/v0.13.8/mach_0.13.8_linux_amd64.zip"
-      sha256 "60f6054affd96876fbc9c75097ec067d61c63a1a5cea3c848db616de1eb196e4"
+      url "https://github.com/TevaServices/mach/releases/download/v0.13.9/mach_0.13.9_linux_amd64.zip"
+      sha256 "1bc1109e28cebc396c0ca5132de6741136095259798bc8590bd48a9165510fdd"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/TevaServices/mach/releases/download/v0.13.8/mach_0.13.8_linux_arm64.zip"
-      sha256 "9e37f6acf67f524009decf16b6e4a3c0fb9f797435869f27f936e6bb6a573a4c"
+      url "https://github.com/TevaServices/mach/releases/download/v0.13.9/mach_0.13.9_linux_arm64.zip"
+      sha256 "320aa8af004e8091748c1d3213c8d3f29d004d15c54c48996763c1796e081c09"
     end
   end
 
